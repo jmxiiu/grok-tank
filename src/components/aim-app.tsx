@@ -485,7 +485,7 @@ function TargetCard({
         ) : null}
       </div>
       <div className="mt-3 flex items-center gap-1.5">
-        <Stepper label={`Target ${index + 1} minus 1 d`} onClick={() => onDistance(stepMm(mm, -Math.round(mmPerScreen / 10)))}>
+        <Stepper label={`Target ${index + 1} minus 5 millimeters`} onClick={() => onDistance(stepMm(mm, -5))}>
           <ChevronsLeft className="size-6" aria-hidden />
         </Stepper>
         <Stepper label={`Target ${index + 1} minus 1 millimeter`} onClick={() => onDistance(stepMm(mm, -1))}>
@@ -540,7 +540,7 @@ function TargetCard({
         <Stepper label={`Target ${index + 1} plus 1 millimeter`} onClick={() => onDistance(stepMm(mm, 1))}>
           <ChevronRight className="size-6" aria-hidden />
         </Stepper>
-        <Stepper label={`Target ${index + 1} plus 1 d`} onClick={() => onDistance(stepMm(mm, Math.round(mmPerScreen / 10)))}>
+        <Stepper label={`Target ${index + 1} plus 5 millimeters`} onClick={() => onDistance(stepMm(mm, 5))}>
           <ChevronsRight className="size-6" aria-hidden />
         </Stepper>
       </div>
